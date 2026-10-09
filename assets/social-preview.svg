@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Snake 3310 — A cobrinha clássica, no navegador">
+ <rect width="1280" height="640" fill="#173360"/>
+ <circle cx="1190" cy="42" r="340" fill="#C7F0D8" opacity="0.04"/>
+ <circle cx="1180" cy="40" r="238" fill="none" stroke="#C7F0D8" opacity="0.12" stroke-width="2"/>
+ <path d="M72 74H1208" stroke="#C7F0D8" stroke-width="3" opacity="0.65"/>
+ <svg x="70" y="198" width="240" height="240" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="10" fill="#2B4C8C"/>
+  <rect x="6" y="6" width="36" height="36" rx="3" fill="#C7F0D8"/>
+  <g fill="#43523D">
+    <rect x="10" y="30" width="16" height="4"/>
+    <rect x="22" y="18" width="4" height="12"/>
+    <rect x="22" y="14" width="12" height="4"/>
+    <rect x="30" y="14" width="4" height="4" fill="#43523D"/>
+    <rect x="34" y="26" width="4" height="4"/>
+  </g>
+  <rect x="31" y="15" width="1" height="1" fill="#C7F0D8"/>
+</svg>
+ <g font-family="DejaVu Sans, sans-serif">
+  <text x="356" y="195" fill="#C7F0D8" font-size="19" letter-spacing="3">CÓDIGO ABERTO · COMUNIDADE · DOCUMENTAÇÃO</text>
+  <text x="350" y="294" fill="#FFFFFF" font-size="82" font-weight="700">Snake 3310</text>
+  <text x="356" y="361" fill="#C7F0D8" font-size="31">A cobrinha clássica, no navegador</text>
+  <text x="356" y="422" fill="#D6DFEC" font-size="22">Jogue · supere seu recorde · entre no ranking</text>
+  <text x="76" y="552" fill="#BBC8DA" font-size="20">github.com/BrunodosSantosVaz/snake-3310</text>
+ </g>
+ <rect x="76" y="487" width="1128" height="1" fill="#C7F0D8" opacity="0.25"/>
+</svg>
