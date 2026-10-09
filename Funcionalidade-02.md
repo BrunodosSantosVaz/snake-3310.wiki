@@ -39,6 +39,11 @@ O usuário vê tela selecionada, estado da partida e mensagens acessíveis. Há 
 - [src/web/index.html](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/index.html)
 - [src/web/main.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/main.ts)
 - [src/web/ui.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/ui.ts)
-- Cenário existente `src/web/ui.test.ts:keyboard navigation`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
+
+## Cenários de verificação relacionados
+
+- `src/web/ui.test.ts:keyboard navigation moves focus`
+- `src/web/game-ui.test.ts:leaving the game and destroying`
+- `src/web/submission-ui.test.ts:a successful game can submit only once`

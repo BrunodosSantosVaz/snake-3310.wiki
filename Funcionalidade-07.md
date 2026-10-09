@@ -41,6 +41,12 @@ Respostas estáveis permitem distinguir processo vivo de serviço pronto. O cont
 - [src/interface/http/app.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/interface/http/app.ts)
 - [src/interface/http/problem.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/interface/http/problem.ts)
 - [src/interface/http/seguranca/headers.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/interface/http/seguranca/headers.ts)
-- Cenário existente `src/interface/http/security-headers.test.ts:test(`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
+
+## Cenários de verificação relacionados
+
+- `tests/aceite/13-esqueleto-andante/esqueleto.test.ts:CA-1`
+- `tests/aceite/13-esqueleto-andante/esqueleto.test.ts:CA-2`
+- `src/interface/http/security-headers.test.ts:the game, API, redirect and errors`
+- `src/interface/http/app.test.ts:never serves dotfiles`

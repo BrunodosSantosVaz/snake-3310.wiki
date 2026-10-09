@@ -51,6 +51,10 @@ Artefato vigente é v0.1.0 e o digest é preservado. Lockfile fixa dependências
 - [tsconfig.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/tsconfig.json)
 - [vite.config.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/vite.config.ts)
 - [vitest.config.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/vitest.config.ts)
-- Cenário existente `tests/empacotamento/smoke.test.ts:test(`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
+
+## Cenários de verificação relacionados
+
+- `tests/empacotamento/smoke.test.ts:native smoke works without npm dependencies`
+- `tests/scripts/prototype-ranking.native.mjs:prototype renders a hostile nickname`

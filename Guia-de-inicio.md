@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/docs/design/icone.svg" alt="" width="96"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/BrunodosSantosVaz/snake-3310/cd5115712481a2727492098ac425309f37e788e1/docs/design/icone.svg" alt="" width="96"></p>
 
 # Snake 3310
 
@@ -9,9 +9,9 @@
 Jogo da cobrinha para navegador, com visual do Nokia 3310 e ranking público. Construído com o
 [Big Bang](https://github.com/BrunodosSantosVaz/big-bang), no modo Flash.
 
-A esteira usa a distribuição oficial [Big Bang v1.5.5](https://github.com/BrunodosSantosVaz/big-bang/releases/tag/v1.5.5), com modo Flash e alvo Tsuru.
+A esteira usa a distribuição oficial [Big Bang v2.0.0](https://github.com/BrunodosSantosVaz/big-bang/releases/tag/v2.0.0), com modo Flash e alvo Tsuru.
 A manutenção do framework e das Actions segue Publicar sem release. A faxina preserva PRs abertos e commits
-exclusivos; o botão Faxina permite simular e a recuperação diária confere sobras. [Procedimento](Historico-docs-operacao-framework-155).
+exclusivos; o botão Faxina permite simular e a recuperação diária confere sobras. [Procedimento atual](Operacao); [manutenção anterior](Historico-docs-operacao-framework-155).
 O [bootstrap da Fundação](Historico-docs-operacao-bootstrap-sem-release-55) prepara esses portões na `main` antes da primeira promoção.
 
 ## Estado atual

@@ -37,6 +37,11 @@ Retorna estado imutável com cobra, alimento, direção, pontos e situação. N�
 ## Fontes e evidências
 
 - [src/web/game.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/game.ts)
-- Cenário existente `src/web/game.test.ts:newGame`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
+
+## Cenários de verificação relacionados
+
+- `src/web/game.test.ts:starts at the prototype position`
+- `src/web/game.test.ts:rapid turns cannot reverse`
+- `src/web/game.test.ts:a full board finishes`

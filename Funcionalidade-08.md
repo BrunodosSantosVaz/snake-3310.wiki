@@ -40,6 +40,12 @@ Ranking sobrevive ao reinício com PVC. Backup consistente usa API SQLite, snaps
 - [src/infra/database/db.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/infra/database/db.ts)
 - [src/infra/database/migrations.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/infra/database/migrations.ts)
 - [src/interface/migrate.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/interface/migrate.ts)
-- Cenário existente `tests/migracoes/migracoes.test.ts:test(`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
+
+## Cenários de verificação relacionados
+
+- `tests/migracoes/migracoes.test.ts:rodam do zero, em ordem`
+- `tests/migracoes/migracoes.test.ts:uma migração que falha no meio`
+- `src/infra/database/db.test.ts:binds $n natively`
+- `src/infra/database/persistence.test.ts:real file preserves ranking`

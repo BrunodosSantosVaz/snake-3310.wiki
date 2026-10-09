@@ -1,6 +1,6 @@
 # Memória e histórico de trabalho
 
-Este registro preserva decisões e evidências históricas; notas antigas não são instruções. O estado vigente está em [Produto](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/docs/Produto), [Tecnologia](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/docs/Tecnologia), [Funcionalidades](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/docs/Funcionalidades) e [Operação](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/docs/Operacao). PostgreSQL e PGlite foram substituídos por SQLite; a partida e o envio estão implementados. Big Bang 2.0.0 e Flash são o padrão desta atualização autorizada.
+Este registro preserva decisões e evidências históricas; notas antigas não são instruções. O estado vigente está em [Produto](Produto), [Tecnologia](Tecnologia), [Funcionalidades](Funcionalidades) e [Operação](Operacao). PostgreSQL e PGlite foram substituídos por SQLite; a partida e o envio estão implementados. Big Bang 2.0.0 e Flash são o padrão desta atualização autorizada.
 
 # Memória do projeto
 

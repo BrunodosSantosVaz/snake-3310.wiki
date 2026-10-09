@@ -40,6 +40,12 @@ Entrega ranking global determinístico. A API expõe dez posições conforme RN-
 - [src/dominio/ranking.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/dominio/ranking.ts)
 - [src/infra/database/score-repository.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/infra/database/score-repository.ts)
 - [src/web/ranking.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/ranking.ts)
-- Cenário existente `src/interface/http/ranking.test.ts:test(`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
+
+## Cenários de verificação relacionados
+
+- `tests/aceite/13-esqueleto-andante/esqueleto.test.ts:CA-3`
+- `tests/aceite/13-esqueleto-andante/esqueleto.test.ts:CA-4`
+- `src/infra/database/score-repository.test.ts:returns the highest scores first`
+- `src/web/ranking.test.ts:shows only the first five`

@@ -38,6 +38,11 @@ Placar válido aparece no ranking público. O filtro de apelidos pode produzir f
 
 - [src/aplicacao/submit-score.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/aplicacao/submit-score.ts)
 - [src/dominio/score-submission.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/dominio/score-submission.ts)
-- Cenário existente `src/interface/http/submit-score.test.ts:test(`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
+
+## Cenários de verificação relacionados
+
+- `src/interface/http/submit-score.test.ts:201 stores once in SQLite`
+- `src/interface/http/submit-score.test.ts:strict JSON validation rejects`
+- `src/web/submission-ui.test.ts:failure %s allows retry`

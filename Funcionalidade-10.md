@@ -32,7 +32,7 @@ Scripts são código revisado; prosa da Wiki não concede execução. Smoke rece
 
 ## Resultados
 
-Uma rodada ao final do lote evita repetição por hábito; novas mudanças ou falhas justificam outra. Capturas de testes são artefatos temporários, não documentação duplicada no Git.
+Uma rodada ao final do lote evita repetição por hábito; novas mudanças ou falhas justificam outra. Scripts de ensaio escrevem capturas em docs/imagens durante a execução. As capturas demonstrativas existentes são migradas à Wiki após publicação confirmada; saídas futuras de ensaio não devem ser versionadas como documentação no repositório público.
 
 ## Fontes e evidências
 

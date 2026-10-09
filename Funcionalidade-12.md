@@ -67,6 +67,17 @@ Framework 2.0.0 instalado pelo atualizador oficial com hash e atestação; matri
 - [AGENTS.md](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/AGENTS.md)
 - [CLAUDE.md](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/CLAUDE.md)
 - [bigbang.toml](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/bigbang.toml)
-- Cenário existente `.bigbang/tests/test_workflows.py:PipelinesSeguros`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
+
+## Cenários de verificação relacionados
+
+- `.bigbang/tests/test_tsuru.py:test_initialization_publishes_exact_image_and_verifies_event`
+- `.bigbang/tests/test_wiki.py:test_cli_proposal_review_and_publication_preserve_original_until_confirmed`
+- `.bigbang/tests/test_wiki.py:test_new_implemented_module_without_documentation_blocks_delivery`
+- `.bigbang/tests/test_wiki.py:test_concurrent_owner_change_is_preserved_and_publication_rejected`
+- `.bigbang/tests/test_community_public.py:test_anonymous_reader_cannot_edit_public_board`
+- `.bigbang/tests/test_flash.py:test_structural_changes_run_complete_suite`
+- `.bigbang/tests/test_faxina.py:test_apaga_o_que_terminou_e_avisa_o_resto`
+
+Estes testes pertencem à release oficial do framework: comprovam seus contratos de geração, Wiki, comunidade, Flash e faxina. A integração deste sistema é verificada separadamente pela CI do SHA final, `bb verificar` e pelos portões documentais/comunitários, sem confundir os dois tipos de evidência.
