@@ -11,6 +11,6 @@
 - [2026-10-07-ci-node-vitest](Historico-docs-pesquisa-2026-10-07-ci-node-vitest)
 - [65-producao-010](Historico-docs-validacao-65-producao-010)
 
-Esta migração preserva o conhecimento dos documentos originais e o histórico Git da Wiki. Aplicativo 0.1.0 permanece produção; atualização do framework e fonte documental ocorre em ciclo sem release do aplicativo. Fontes e decisões atuais são identificadas pelo commit `cd5115712481a2727492098ac425309f37e788e1`.
+Esta migração preserva o conhecimento dos documentos originais e o histórico Git da Wiki. Aplicativo 0.1.0 permanece produção; atualização do framework e fonte documental ocorre em ciclo sem release do aplicativo. Fontes e decisões atuais são identificadas pelo commit `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`.
 
 - [ADR-0005-wiki-publica](ADR-0005-wiki-publica)
