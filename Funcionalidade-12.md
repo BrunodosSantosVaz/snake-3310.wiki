@@ -81,3 +81,9 @@ Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execuç
 - `.bigbang/tests/test_faxina.py:test_apaga_o_que_terminou_e_avisa_o_resto`
 
 Estes testes pertencem à release oficial do framework: comprovam seus contratos de geração, Wiki, comunidade, Flash e faxina. A integração deste sistema é verificada separadamente pela CI do SHA final, `bb verificar` e pelos portões documentais/comunitários, sem confundir os dois tipos de evidência.
+
+## Ponte de compatibilidade do validador confiado
+
+A branch de destino ainda executa o Big Bang 1.5.5 para julgar o PR de atualização. Esse código confiado lê RNs locais e a tabela de dependências de STACK.md; ele ainda não sabe resolver a Wiki. O commit [`a51de92b0c5d9dab77e97942d3129ae19f78f3cb`](https://github.com/BrunodosSantosVaz/snake-3310/commit/a51de92b0c5d9dab77e97942d3129ae19f78f3cb) preserva somente esses contratos de entrada, explicitamente classificados no manifesto. A documentação oficial continua na Wiki. Nenhum portão é desligado ou substituído.
+
+Depois da atualização oficial na main/develop, uma tarefa própria remove os contratos transitórios, pois o validador 2.0.0 lê os aliases da Wiki publicada. Essa remoção passa por PR, CI e revisão independente. RNs/aceites e artefato continuam inalterados. A migração só termina depois dessa segunda etapa; a presença temporária é declarada, não conclusão documental definitiva.
