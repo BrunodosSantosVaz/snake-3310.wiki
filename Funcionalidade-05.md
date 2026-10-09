@@ -1,6 +1,6 @@
 # Envio e validação de placar
 
-Código documentado `cd5115712481a2727492098ac425309f37e788e1`. Requisitos: RN-0005.
+Código documentado `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`. Requisitos: RN-0005.
 
 ## Finalidade
 
@@ -36,8 +36,8 @@ Placar válido aparece no ranking público. O filtro de apelidos pode produzir f
 
 ## Fontes e evidências
 
-- [src/aplicacao/submit-score.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/aplicacao/submit-score.ts)
-- [src/dominio/score-submission.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/dominio/score-submission.ts)
+- [src/aplicacao/submit-score.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/aplicacao/submit-score.ts)
+- [src/dominio/score-submission.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/dominio/score-submission.ts)
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
 

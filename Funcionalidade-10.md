@@ -1,6 +1,6 @@
 # Seleção de testes e ferramentas
 
-Código documentado `cd5115712481a2727492098ac425309f37e788e1`. Requisitos: RF-QUALIDADE.
+Código documentado `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`. Requisitos: RF-QUALIDADE.
 
 ## Finalidade
 
@@ -36,15 +36,15 @@ Uma rodada ao final do lote evita repetição por hábito; novas mudanças ou fa
 
 ## Fontes e evidências
 
-- [scripts/affected-graph.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/scripts/affected-graph.mjs)
-- [scripts/affected-selection.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/scripts/affected-selection.mjs)
-- [scripts/affected-tests.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/scripts/affected-tests.mjs)
-- [scripts/check-design.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/scripts/check-design.mjs)
-- [scripts/check-game-ui.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/scripts/check-game-ui.mjs)
-- [scripts/check-ui.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/scripts/check-ui.mjs)
-- [scripts/install-ci.sh](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/scripts/install-ci.sh)
-- [scripts/prepare-acceptance.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/scripts/prepare-acceptance.mjs)
-- [scripts/smoke.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/scripts/smoke.mjs)
+- [scripts/affected-graph.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/scripts/affected-graph.mjs)
+- [scripts/affected-selection.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/scripts/affected-selection.mjs)
+- [scripts/affected-tests.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/scripts/affected-tests.mjs)
+- [scripts/check-design.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/scripts/check-design.mjs)
+- [scripts/check-game-ui.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/scripts/check-game-ui.mjs)
+- [scripts/check-ui.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/scripts/check-ui.mjs)
+- [scripts/install-ci.sh](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/scripts/install-ci.sh)
+- [scripts/prepare-acceptance.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/scripts/prepare-acceptance.mjs)
+- [scripts/smoke.mjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/scripts/smoke.mjs)
 - Cenário existente `tests/scripts/affected-tests.native.mjs:unknown, deleted, empty and unsafe`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.

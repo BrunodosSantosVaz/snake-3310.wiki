@@ -1,6 +1,6 @@
 # Persistência e migrações SQLite
 
-Código documentado `cd5115712481a2727492098ac425309f37e788e1`. Requisitos: RN-0001, RN-0003, RN-0005.
+Código documentado `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`. Requisitos: RN-0001, RN-0003, RN-0005.
 
 ## Finalidade
 
@@ -36,10 +36,10 @@ Ranking sobrevive ao reinício com PVC. Backup consistente usa API SQLite, snaps
 
 ## Fontes e evidências
 
-- [migrations/0001_create_scores.sql](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/migrations/0001_create_scores.sql)
-- [src/infra/database/db.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/infra/database/db.ts)
-- [src/infra/database/migrations.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/infra/database/migrations.ts)
-- [src/interface/migrate.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/interface/migrate.ts)
+- [migrations/0001_create_scores.sql](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/migrations/0001_create_scores.sql)
+- [src/infra/database/db.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/infra/database/db.ts)
+- [src/infra/database/migrations.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/infra/database/migrations.ts)
+- [src/interface/migrate.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/interface/migrate.ts)
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
 

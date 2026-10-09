@@ -1,6 +1,6 @@
 # Partida e pontuação
 
-Código documentado `cd5115712481a2727492098ac425309f37e788e1`. Requisitos: RN-0004.
+Código documentado `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`. Requisitos: RN-0004.
 
 ## Finalidade
 
@@ -36,7 +36,7 @@ Retorna estado imutável com cobra, alimento, direção, pontos e situação. N�
 
 ## Fontes e evidências
 
-- [src/web/game.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/game.ts)
+- [src/web/game.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/web/game.ts)
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
 

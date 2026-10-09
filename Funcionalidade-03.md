@@ -1,6 +1,6 @@
 # Renderização e identidade
 
-Código documentado `cd5115712481a2727492098ac425309f37e788e1`. Requisitos: RN-0004.
+Código documentado `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`. Requisitos: RN-0004.
 
 ## Finalidade
 
@@ -36,13 +36,13 @@ Produz interface retrô e recursos locais. SVGs e tokens permanecem no código p
 
 ## Fontes e evidências
 
-- [docs/design/icone.svg](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/docs/design/icone.svg)
-- [docs/design/logo.svg](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/docs/design/logo.svg)
-- [docs/design/tokens.css](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/docs/design/tokens.css)
-- [src/web/canvas.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/canvas.ts)
-- [src/web/public/icone.svg](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/public/icone.svg)
-- [src/web/styles.css](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/styles.css)
-- [src/web/texts.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/texts.ts)
+- [docs/design/icone.svg](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/docs/design/icone.svg)
+- [docs/design/logo.svg](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/docs/design/logo.svg)
+- [docs/design/tokens.css](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/docs/design/tokens.css)
+- [src/web/canvas.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/web/canvas.ts)
+- [src/web/public/icone.svg](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/web/public/icone.svg)
+- [src/web/styles.css](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/web/styles.css)
+- [src/web/texts.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/web/texts.ts)
 - Cenário existente `tests/aceite/28-partida-completa/browser.test.ts:CA-8`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.

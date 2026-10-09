@@ -1,6 +1,6 @@
 # Inicialização e configuração
 
-Código documentado `cd5115712481a2727492098ac425309f37e788e1`. Requisitos: RN-0002, RN-0003.
+Código documentado `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`. Requisitos: RN-0002, RN-0003.
 
 ## Finalidade
 
@@ -36,9 +36,9 @@ Entrega serviço pronto e fechamento previsível. O ambiente Tsuru usa /data/sna
 
 ## Fontes e evidências
 
-- [src/infra/config.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/infra/config.ts)
-- [src/interface/main.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/interface/main.ts)
-- [src/interface/startup.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/interface/startup.ts)
+- [src/infra/config.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/infra/config.ts)
+- [src/interface/main.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/interface/main.ts)
+- [src/interface/startup.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/interface/startup.ts)
 - Cenário existente `src/interface/startup.test.ts:startup migrates`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.

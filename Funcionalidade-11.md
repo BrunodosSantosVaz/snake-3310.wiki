@@ -1,6 +1,6 @@
 # Build, contratos e distribuição
 
-Código documentado `cd5115712481a2727492098ac425309f37e788e1`. Requisitos: RF-ENTREGA.
+Código documentado `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`. Requisitos: RF-ENTREGA.
 
 ## Finalidade
 
@@ -36,21 +36,21 @@ Artefato vigente é v0.1.0 e o digest é preservado. Lockfile fixa dependências
 
 ## Fontes e evidências
 
-- [.dependency-cruiser.cjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/.dependency-cruiser.cjs)
-- [.dockerignore](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/.dockerignore)
-- [Dockerfile](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/Dockerfile)
-- [deploy/app.env.example](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/deploy/app.env.example)
-- [deploy/compose.yaml](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/deploy/compose.yaml)
-- [docs/api/openapi.yaml](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/docs/api/openapi.yaml)
-- [docs/prototipos/fundacao/index.html](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/docs/prototipos/fundacao/index.html)
-- [eslint.config.js](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/eslint.config.js)
-- [package-lock.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/package-lock.json)
-- [package.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/package.json)
-- [src/tsconfig.build.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/tsconfig.build.json)
-- [src/web/tsconfig.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/tsconfig.json)
-- [tsconfig.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/tsconfig.json)
-- [vite.config.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/vite.config.ts)
-- [vitest.config.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/vitest.config.ts)
+- [.dependency-cruiser.cjs](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.dependency-cruiser.cjs)
+- [.dockerignore](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.dockerignore)
+- [Dockerfile](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/Dockerfile)
+- [deploy/app.env.example](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/deploy/app.env.example)
+- [deploy/compose.yaml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/deploy/compose.yaml)
+- [docs/api/openapi.yaml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/docs/api/openapi.yaml)
+- [docs/prototipos/fundacao/index.html](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/docs/prototipos/fundacao/index.html)
+- [eslint.config.js](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/eslint.config.js)
+- [package-lock.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/package-lock.json)
+- [package.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/package.json)
+- [src/tsconfig.build.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/tsconfig.build.json)
+- [src/web/tsconfig.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/web/tsconfig.json)
+- [tsconfig.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/tsconfig.json)
+- [vite.config.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/vite.config.ts)
+- [vitest.config.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/vitest.config.ts)
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
 

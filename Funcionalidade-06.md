@@ -1,6 +1,6 @@
 # Limite de envios e IP confiável
 
-Código documentado `cd5115712481a2727492098ac425309f37e788e1`. Requisitos: RN-0006.
+Código documentado `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`. Requisitos: RN-0006.
 
 ## Finalidade
 
@@ -36,9 +36,9 @@ Fornece proteção por instância, com testes de saturação, cabeçalhos falsos
 
 ## Fontes e evidências
 
-- [src/infra/ip.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/infra/ip.ts)
-- [src/interface/http/seguranca/client-ip.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/interface/http/seguranca/client-ip.ts)
-- [src/interface/http/seguranca/score-limit.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/interface/http/seguranca/score-limit.ts)
+- [src/infra/ip.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/infra/ip.ts)
+- [src/interface/http/seguranca/client-ip.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/interface/http/seguranca/client-ip.ts)
+- [src/interface/http/seguranca/score-limit.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/interface/http/seguranca/score-limit.ts)
 - Cenário existente `src/interface/http/seguranca/score-limit.test.ts:ScoreLimit`.
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.

@@ -19,7 +19,7 @@
 [Planejamento](https://github.com/users/BrunodosSantosVaz/projects/25), [Execução](https://github.com/users/BrunodosSantosVaz/projects/26), [Bugs](https://github.com/users/BrunodosSantosVaz/projects/27)
 
 
-Aplicativo **0.1.0** · Big Bang **2.0.0** · código `cd5115712481a2727492098ac425309f37e788e1`.
+Aplicativo **0.1.0** · Big Bang **2.0.1** · código `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`.
 
 - [Ambiente e configuração](Ambiente)
 - [Índice documental migrado](Historico-docs-README)

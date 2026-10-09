@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/BrunodosSantosVaz/snake-3310/cd5115712481a2727492098ac425309f37e788e1/docs/design/icone.svg" alt="" width="96"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/BrunodosSantosVaz/snake-3310/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/docs/design/icone.svg" alt="" width="96"></p>
 
 # Snake 3310
 
@@ -9,7 +9,7 @@
 Jogo da cobrinha para navegador, com visual do Nokia 3310 e ranking público. Construído com o
 [Big Bang](https://github.com/BrunodosSantosVaz/big-bang), no modo Flash.
 
-A esteira usa a distribuição oficial [Big Bang v2.0.0](https://github.com/BrunodosSantosVaz/big-bang/releases/tag/v2.0.0), com modo Flash e alvo Tsuru.
+A esteira usa a distribuição oficial [Big Bang v2.0.1](https://github.com/BrunodosSantosVaz/big-bang/releases/tag/v2.0.1), com modo Flash e alvo Tsuru.
 A manutenção do framework e das Actions segue Publicar sem release. A faxina preserva PRs abertos e commits
 exclusivos; o botão Faxina permite simular e a recuperação diária confere sobras. [Procedimento atual](Operacao); [manutenção anterior](Historico-docs-operacao-framework-155).
 O [bootstrap da Fundação](Historico-docs-operacao-bootstrap-sem-release-55) prepara esses portões na `main` antes da primeira promoção.
@@ -86,7 +86,7 @@ O helper opcional de Docker está em [Empacotamento](Historico-docs-operacao-emp
 Para consultar o ranking local depois de configurar o banco, aplicar as migrações e iniciar o servidor, faça
 `GET <BASE_PATH>/api/placares`. A resposta contém só `nickname` e `points`; datas e IDs ficam no servidor.
 A rota não aceita parâmetros de consulta: campos desconhecidos recebem 400. O contrato está em
-[docs/api/openapi.yaml](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/docs/api/openapi.yaml). Na tela, use 2/8, setas ou W/S para selecionar, OK/Enter para abrir e
+[docs/api/openapi.yaml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/docs/api/openapi.yaml). Na tela, use 2/8, setas ou W/S para selecionar, OK/Enter para abrir e
 C/Esc para voltar. No ranking, OK repete a consulta. Em Jogar, use setas, WASD ou 2/4/6/8 para mover e espaço/5
 para pausar e retomar. Perder o foco pausa; C/Esc volta ao menu. Após a partida, Jogar de novo começa com zero
 pontos e devolve o foco à arena. No diálogo de fim, preencha um apelido público de 3 a 12 letras/números e escolha
@@ -207,7 +207,7 @@ e do proxy podem conter IP/metadados e precisam de acesso/retenção operacional
 anonimato. Confira [inventário de dados](Historico-docs-dados-inventario).
 
 A API aplica CSP da própria origem, bloqueio de frames, nosniff, política de referrer e permissões restritas;
-HSTS é ativado em produção. Falhas retornam Problem Details sem mensagens internas. Siga [SECURITY](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/SECURITY.md)
+HSTS é ativado em produção. Falhas retornam Problem Details sem mensagens internas. Siga [SECURITY](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/SECURITY.md)
 para relato privado. Tokens de deploy pertencem aos ambientes do GitHub, não ao código ou ao front.
 
 ## Limitações conhecidas
@@ -228,10 +228,10 @@ após a gravação, portanto uma nova tentativa pode criar outro placar; a API n
 
 ## Contribuindo
 
-Use os formulários de issues e [CONTRIBUTING](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/CONTRIBUTING.md). Cada tarefa tem branch/PR próprio, aceites congelados
-não são reescritos e a revisão é independente. Consulte [CODE_OF_CONDUCT](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/CODE_OF_CONDUCT.md).
+Use os formulários de issues e [CONTRIBUTING](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/CONTRIBUTING.md). Cada tarefa tem branch/PR próprio, aceites congelados
+não são reescritos e a revisão é independente. Consulte [CODE_OF_CONDUCT](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/CODE_OF_CONDUCT.md).
 
 ## Licença
 
-[MIT](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/LICENSE). Componentes de terceiros mantêm suas licenças próprias. A referência visual ao Nokia 3310 não
+[MIT](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/LICENSE). Componentes de terceiros mantêm suas licenças próprias. A referência visual ao Nokia 3310 não
 implica vínculo com a fabricante.

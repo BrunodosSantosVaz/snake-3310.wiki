@@ -1,6 +1,6 @@
 # Ranking público e desempate
 
-Código documentado `cd5115712481a2727492098ac425309f37e788e1`. Requisitos: RN-0001.
+Código documentado `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`. Requisitos: RN-0001.
 
 ## Finalidade
 
@@ -36,10 +36,10 @@ Entrega ranking global determinístico. A API expõe dez posições conforme RN-
 
 ## Fontes e evidências
 
-- [src/aplicacao/ranking.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/aplicacao/ranking.ts)
-- [src/dominio/ranking.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/dominio/ranking.ts)
-- [src/infra/database/score-repository.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/infra/database/score-repository.ts)
-- [src/web/ranking.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/ranking.ts)
+- [src/aplicacao/ranking.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/aplicacao/ranking.ts)
+- [src/dominio/ranking.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/dominio/ranking.ts)
+- [src/infra/database/score-repository.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/infra/database/score-repository.ts)
+- [src/web/ranking.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/web/ranking.ts)
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
 

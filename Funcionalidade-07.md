@@ -1,6 +1,6 @@
 # HTTP, saúde e proteção de respostas
 
-Código documentado `cd5115712481a2727492098ac425309f37e788e1`. Requisitos: RN-0002, RN-0003.
+Código documentado `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`. Requisitos: RN-0002, RN-0003.
 
 ## Finalidade
 
@@ -36,11 +36,11 @@ Respostas estáveis permitem distinguir processo vivo de serviço pronto. O cont
 
 ## Fontes e evidências
 
-- [src/aplicacao/health.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/aplicacao/health.ts)
-- [src/infra/database/probe.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/infra/database/probe.ts)
-- [src/interface/http/app.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/interface/http/app.ts)
-- [src/interface/http/problem.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/interface/http/problem.ts)
-- [src/interface/http/seguranca/headers.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/interface/http/seguranca/headers.ts)
+- [src/aplicacao/health.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/aplicacao/health.ts)
+- [src/infra/database/probe.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/infra/database/probe.ts)
+- [src/interface/http/app.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/interface/http/app.ts)
+- [src/interface/http/problem.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/interface/http/problem.ts)
+- [src/interface/http/seguranca/headers.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/interface/http/seguranca/headers.ts)
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
 

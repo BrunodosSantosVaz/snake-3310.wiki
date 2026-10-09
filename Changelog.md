@@ -6,6 +6,7 @@ Mudanças em português, no formato Keep a Changelog. A versão é preenchida pe
 
 ### Documentação
 
+- Wiki como fonte oficial, cobertura funcional completa, navegação e matriz rastreável; Big Bang 2.0.1 oficial e retirada da ponte de validação antiga. README aponta à Wiki, Discussions e painéis públicos de leitura. Artefato publicado preservado, sem nova versão do sistema.
 - Recibos da produção v0.1.0, README e operação revisados pelo épico #65, sem nova imagem ou versão do jogo.
 - Atualização oficial do framework 1.5.3 pelo PR #64, preservando runtime, aceites e configuração Flash/Tsuru.
 

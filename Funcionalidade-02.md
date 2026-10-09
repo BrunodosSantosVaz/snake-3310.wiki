@@ -1,6 +1,6 @@
 # Telas, teclado e pausa
 
-Código documentado `cd5115712481a2727492098ac425309f37e788e1`. Requisitos: RN-0002, RN-0004, RN-0005.
+Código documentado `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`. Requisitos: RN-0002, RN-0004, RN-0005.
 
 ## Finalidade
 
@@ -36,9 +36,9 @@ O usuário vê tela selecionada, estado da partida e mensagens acessíveis. Há 
 
 ## Fontes e evidências
 
-- [src/web/index.html](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/index.html)
-- [src/web/main.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/main.ts)
-- [src/web/ui.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/cd5115712481a2727492098ac425309f37e788e1/src/web/ui.ts)
+- [src/web/index.html](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/web/index.html)
+- [src/web/main.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/web/main.ts)
+- [src/web/ui.ts](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/src/web/ui.ts)
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
 

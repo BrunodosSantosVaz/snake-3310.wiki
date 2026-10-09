@@ -20,14 +20,12 @@ Produção: https://tsuru.frontzap.com.br/snake-3310/ · Homologação: https://
 
 ## Manutenção atual do framework
 
-Big Bang **2.0.0** instalado pelo atualizador oficial com verificação SHA-256 e atestação. PR [#80](https://github.com/BrunodosSantosVaz/snake-3310/pull/80) e issue [#79](https://github.com/BrunodosSantosVaz/snake-3310/issues/79) registram esta entrega. Modo **Flash** foi autorizado; testes permanecem escritos antes, rodados ao final, com suíte completa na mudança estrutural da esteira e antes de produção.
+Big Bang **2.0.1** instalado pelo atualizador oficial com verificação SHA-256 e atestação. PR [#84](https://github.com/BrunodosSantosVaz/snake-3310/pull/84) e issue [#81](https://github.com/BrunodosSantosVaz/snake-3310/issues/81) registram esta entrega. Modo **Flash** foi autorizado; testes permanecem escritos antes, rodados ao final, com suíte completa na mudança estrutural da esteira e antes de produção.
 
 Publicar sem release conserva versão e bytes do artefato. Executa-se simulação antes da publicação real autorizada, revisão independente e CI do SHA entregue. A Wiki precisa estar publicada e validada; nenhum scanner ou teste é desligado. Na finalização, apenas branches incorporadas e sem trabalho exclusivo são removidas.
 
 Os recibos finais de CI/publicação são registrados na issue; referências históricas a v1.5.5 documentam a manutenção anterior e não o framework instalado agora. Não se presume novo ensaio físico, novo backup externo ou novo deploy do binário por atualizar documentação.
 
-## Ponte de compatibilidade do validador confiado
+## Transição dos validadores concluída no código
 
-A branch de destino ainda executa o Big Bang 1.5.5 para julgar o PR de atualização. Esse código confiado lê RNs locais e a tabela de dependências de STACK.md; ele ainda não sabe resolver a Wiki. O commit [`a51de92b0c5d9dab77e97942d3129ae19f78f3cb`](https://github.com/BrunodosSantosVaz/snake-3310/commit/a51de92b0c5d9dab77e97942d3129ae19f78f3cb) preserva somente esses contratos de entrada, explicitamente classificados no manifesto. A documentação oficial continua na Wiki. Nenhum portão é desligado ou substituído.
-
-Depois da atualização oficial na main/develop, uma tarefa própria remove os contratos transitórios, pois o validador 2.0.0 lê os aliases da Wiki publicada. Essa remoção passa por PR, CI e revisão independente. RNs/aceites e artefato continuam inalterados. A migração só termina depois dessa segunda etapa; a presença temporária é declarada, não conclusão documental definitiva.
+As branches confiadas main e develop receberam o Big Bang 2.0.0 pela primeira etapa. A issue [#81](https://github.com/BrunodosSantosVaz/snake-3310/issues/81) instala o pacote oficial 2.0.1 e remove as RNs locais e a tabela STACK transitórias, incluindo as exceções do manifesto. A Wiki foi confirmada antes da remoção; aliases, regras e testes de aceite permanecem íntegros. O validador confiado resolve esses documentos na Wiki fixada. Revisão, CI e publicação sem release continuam obrigatórias antes de encerrar a entrega.
