@@ -18,7 +18,7 @@ Produção: https://tsuru.frontzap.com.br/snake-3310/ · Homologação: https://
 - [rotacao-segredos](Historico-docs-operacao-rotacao-segredos)
 - [voltar-versao](Historico-docs-operacao-voltar-versao)
 
-## Manutenção atual do framework
+## Manutenção anterior do framework 2.0.1
 
 Big Bang **2.0.1** instalado pelo atualizador oficial com verificação SHA-256 e atestação. PR [#84](https://github.com/BrunodosSantosVaz/snake-3310/pull/84) e issue [#81](https://github.com/BrunodosSantosVaz/snake-3310/issues/81) registram esta entrega. Modo **Flash** foi autorizado; testes permanecem escritos antes, rodados ao final, com suíte completa na mudança estrutural da esteira e antes de produção.
 
@@ -29,3 +29,7 @@ Os recibos finais de CI/publicação são registrados na issue; referências his
 ## Transição dos validadores concluída no código
 
 As branches confiadas main e develop receberam o Big Bang 2.0.0 pela primeira etapa. A issue [#81](https://github.com/BrunodosSantosVaz/snake-3310/issues/81) instala o pacote oficial 2.0.1 e remove as RNs locais e a tabela STACK transitórias, incluindo as exceções do manifesto. A Wiki foi confirmada antes da remoção; aliases, regras e testes de aceite permanecem íntegros. O validador confiado resolve esses documentos na Wiki fixada. Revisão, CI e publicação sem release continuam obrigatórias antes de encerrar a entrega.
+
+## Atualização atual do framework para 3.0.0
+
+A [proposta do PR #87](https://github.com/BrunodosSantosVaz/snake-3310/pull/87) contém Big Bang 3.0.0 e mantém Flash, Tsuru e o fluxo legado. O [registro operacional](Operacao-framework-300) apresenta verificações, o bloqueio documental resolvido na proposta e o snapshot com volta ensaiada. Nenhuma nova imagem, release do jogo ou mudança de produção faz parte deste PR. Migração v3, controles e piloto autonomous serão executados depois, em partes revisadas separadamente.

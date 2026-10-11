@@ -210,3 +210,7 @@ em checkout isolado, preservando a suíte congelada. Não apresentar essa prova 
   falhou antes do fix e passou depois, junto dos estados vazio/erro. A validação atual de apelido já recusava HTML;
   a reprodução injeta o dado diretamente no ranking para provar a proteção da renderização, sem alegar exploração pela entrada normal.
   Não dispensar o alerta: aguardar a análise na main para registrar fixed. O jogo publicado já usa textContent.
+
+## Piloto Big Bang 3.0.0 — atualização documental
+
+A atualização oficial no PR #87 preserva o fluxo legado, mas os carimbos de versão mudam hashes de 29 fontes geradas em SNAKE-12. Revise a página funcional e os limites reais antes de renovar hashes; não trate bb verificar como substituto de bb docs validate. A #290 corrige a documentação deste piloto e a #291 registra o achado para o framework 3.0.1. Snapshot e volta local ensaiada estão na #259 e em [Operação da atualização](Operacao-framework-300). Quadro único, grouping, autonomous e publicação do piloto ainda dependem das etapas posteriores.

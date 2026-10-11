@@ -14,3 +14,5 @@
 Esta migração preserva o conhecimento dos documentos originais e o histórico Git da Wiki. Aplicativo 0.1.0 permanece produção; atualização do framework e fonte documental ocorre em ciclo sem release do aplicativo. Fontes e decisões atuais são identificadas pelo commit `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`.
 
 - [ADR-0005-wiki-publica](ADR-0005-wiki-publica)
+
+- [Atualização oficial Big Bang 3.0.0 e piloto](Operacao-framework-300): proposta no PR #87; aplicativo 0.1.0 e decisões anteriores preservados.

@@ -1,6 +1,6 @@
 # Esteira, manutenção e documentação pública
 
-Código documentado `d36b9cea1ffb0b1b75c68d24dcbb864156946c72`. Requisitos: RF-ENTREGA.
+Código documentado `4400c25f85bf82fc29c1b2cccefddaa0b476cdb0`. Requisitos: RF-ENTREGA.
 
 ## Finalidade
 
@@ -8,7 +8,7 @@ Organizar entrega com CI, revisão independente, homologação, publicação e l
 
 ## Atores
 
-Dono decide escopo e produção; IA assume issue em worktree próprio; GitHub Actions aplica contratos gerados pelo Big Bang 2.0.1.
+Dono decide escopo e produção; IA assume issue em worktree próprio; GitHub Actions aplica contratos gerados pelo Big Bang 3.0.0, ainda no fluxo legado.
 
 ## Pré-condições
 
@@ -32,41 +32,41 @@ Público lê painéis; editar exige permissão explícita. Só dono autorizado l
 
 ## Resultados
 
-Framework 2.0.1 instalado pelo atualizador oficial com hash e atestação; matriz pública cobre fontes do sistema. Testes do framework são evidência da release oficial, distinta da CI de integração deste projeto. Social preview pronto não implica upload confirmado.
+A árvore do PR #87 contém o framework 3.0.0 obtido pelo atualizador oficial com hash e atestação; matriz pública cobre fontes do sistema. Testes do framework são evidência da release oficial, distinta da CI de integração deste projeto. Social preview pronto não implica upload confirmado.
 
 ## Fontes e evidências
 
-- [.bigbang-producao.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.bigbang-producao.json)
-- [.github/ISSUE_TEMPLATE/bb-bug.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/ISSUE_TEMPLATE/bb-bug.yml)
-- [.github/ISSUE_TEMPLATE/bb-documentacao.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/ISSUE_TEMPLATE/bb-documentacao.yml)
-- [.github/ISSUE_TEMPLATE/bb-epico.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/ISSUE_TEMPLATE/bb-epico.yml)
-- [.github/ISSUE_TEMPLATE/bb-fundacao.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/ISSUE_TEMPLATE/bb-fundacao.yml)
-- [.github/ISSUE_TEMPLATE/bb-tarefa.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/ISSUE_TEMPLATE/bb-tarefa.yml)
-- [.github/ISSUE_TEMPLATE/bb-teste-aceite.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/ISSUE_TEMPLATE/bb-teste-aceite.yml)
-- [.github/ISSUE_TEMPLATE/config.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/ISSUE_TEMPLATE/config.yml)
-- [.github/dependabot.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/dependabot.yml)
-- [.github/pull_request_template.md](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/pull_request_template.md)
-- [.github/workflows/bb-candidata.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-candidata.yml)
-- [.github/workflows/bb-ci.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-ci.yml)
-- [.github/workflows/bb-codeql.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-codeql.yml)
-- [.github/workflows/bb-criar-branches.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-criar-branches.yml)
-- [.github/workflows/bb-encerrar.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-encerrar.yml)
-- [.github/workflows/bb-faxina.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-faxina.yml)
-- [.github/workflows/bb-iniciar-sprint.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-iniciar-sprint.yml)
-- [.github/workflows/bb-integrar-release.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-integrar-release.yml)
-- [.github/workflows/bb-kanban.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-kanban.yml)
-- [.github/workflows/bb-mesclar-pr.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-mesclar-pr.yml)
-- [.github/workflows/bb-posses.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-posses.yml)
-- [.github/workflows/bb-publicar-producao.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-publicar-producao.yml)
-- [.github/workflows/bb-publicar-sem-release.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-publicar-sem-release.yml)
-- [.github/workflows/bb-regras-pr.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-regras-pr.yml)
-- [.github/workflows/bb-seguranca.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-seguranca.yml)
-- [.github/workflows/bb-tarefa-de-correcao.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-tarefa-de-correcao.yml)
-- [.github/workflows/bb-ver-paineis.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-ver-paineis.yml)
-- [.github/workflows/bb-voltar-versao.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/.github/workflows/bb-voltar-versao.yml)
-- [AGENTS.md](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/AGENTS.md)
-- [CLAUDE.md](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/CLAUDE.md)
-- [bigbang.toml](https://github.com/BrunodosSantosVaz/snake-3310/blob/d36b9cea1ffb0b1b75c68d24dcbb864156946c72/bigbang.toml)
+- [.bigbang-producao.json](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.bigbang-producao.json)
+- [.github/ISSUE_TEMPLATE/bb-bug.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/ISSUE_TEMPLATE/bb-bug.yml)
+- [.github/ISSUE_TEMPLATE/bb-documentacao.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/ISSUE_TEMPLATE/bb-documentacao.yml)
+- [.github/ISSUE_TEMPLATE/bb-epico.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/ISSUE_TEMPLATE/bb-epico.yml)
+- [.github/ISSUE_TEMPLATE/bb-fundacao.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/ISSUE_TEMPLATE/bb-fundacao.yml)
+- [.github/ISSUE_TEMPLATE/bb-tarefa.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/ISSUE_TEMPLATE/bb-tarefa.yml)
+- [.github/ISSUE_TEMPLATE/bb-teste-aceite.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/ISSUE_TEMPLATE/bb-teste-aceite.yml)
+- [.github/ISSUE_TEMPLATE/config.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/ISSUE_TEMPLATE/config.yml)
+- [.github/dependabot.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/dependabot.yml)
+- [.github/pull_request_template.md](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/pull_request_template.md)
+- [.github/workflows/bb-candidata.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-candidata.yml)
+- [.github/workflows/bb-ci.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-ci.yml)
+- [.github/workflows/bb-codeql.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-codeql.yml)
+- [.github/workflows/bb-criar-branches.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-criar-branches.yml)
+- [.github/workflows/bb-encerrar.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-encerrar.yml)
+- [.github/workflows/bb-faxina.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-faxina.yml)
+- [.github/workflows/bb-iniciar-sprint.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-iniciar-sprint.yml)
+- [.github/workflows/bb-integrar-release.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-integrar-release.yml)
+- [.github/workflows/bb-kanban.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-kanban.yml)
+- [.github/workflows/bb-mesclar-pr.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-mesclar-pr.yml)
+- [.github/workflows/bb-posses.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-posses.yml)
+- [.github/workflows/bb-publicar-producao.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-publicar-producao.yml)
+- [.github/workflows/bb-publicar-sem-release.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-publicar-sem-release.yml)
+- [.github/workflows/bb-regras-pr.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-regras-pr.yml)
+- [.github/workflows/bb-seguranca.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-seguranca.yml)
+- [.github/workflows/bb-tarefa-de-correcao.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-tarefa-de-correcao.yml)
+- [.github/workflows/bb-ver-paineis.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-ver-paineis.yml)
+- [.github/workflows/bb-voltar-versao.yml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/.github/workflows/bb-voltar-versao.yml)
+- [AGENTS.md](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/AGENTS.md)
+- [CLAUDE.md](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/CLAUDE.md)
+- [bigbang.toml](https://github.com/BrunodosSantosVaz/snake-3310/blob/4400c25f85bf82fc29c1b2cccefddaa0b476cdb0/bigbang.toml)
 
 Os caminhos e cenários acima demonstram rastreabilidade; o resultado da execução é conferido na CI do SHA entregue.
 
@@ -89,3 +89,11 @@ As branches confiadas main e develop receberam o Big Bang 2.0.0 pela primeira et
 ## Atualização oficial 2.0.1
 
 O pacote verificado por SHA-256 e atestação atualiza o validador de badges: imagem e destino externo são conferidos separadamente, inclusive com parênteses em URL ou título, escapes e URLs delimitadas. Links internos inválidos bloqueiam a entrega. Configuração do projeto conserva perfil, alvo, comandos, painéis e permissões; somente a versão do framework muda. Sem nova versão ou compilação do artefato. A CI completa verifica esta mudança estrutural no SHA final.
+
+## Atualização oficial 3.0.0 e limites desta etapa
+
+O [PR #87](https://github.com/BrunodosSantosVaz/snake-3310/pull/87) atualiza a dependência Big Bang para a [release oficial v3.0.0](https://github.com/BrunodosSantosVaz/big-bang/releases/tag/v3.0.0). O pacote tem SHA-256 e atestação conferidos pelo atualizador. Os arquivos gerados passam a registrar essa versão; o manifesto funcional acompanha os hashes da árvore documentada depois da revisão do conteúdo desta página. A configuração conserva Flash, perfil deploy, alvo Tsuru, comandos, três painéis públicos e labels legadas. As Actions geradas continuam usando o fluxo epic-branch: instalar o framework não adota automaticamente grouping, quadro único ou autonomous.
+
+Esta proposta corrige o bloqueio documental observado no piloto, sem editar o framework instalado, as regras de negócio, a stack, os testes de aceite ou o artefato publicado 0.1.0. A [operação desta atualização](Operacao-framework-300) registra verificações, snapshot e volta. A adoção posterior config → board → workflow → labels fica em PRs separados, cada qual com simulação, snapshot, revisão independente e CI no SHA exato.
+
+A proposta da Wiki é fixada no manifesto e deve ser revisada junto ao código. Sua publicação oficial e a promoção da atualização para main permanecem pendentes; não são demonstradas pelo simples push da branch documental. Produção só avança pelo ambiente aprovado pelo dono.
