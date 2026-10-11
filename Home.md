@@ -2,7 +2,7 @@
 
 Jogo da cobrinha inspirado no Nokia 3310, com partida no navegador e ranking público persistente em SQLite.
 
-Documentação oficial em português do Brasil. Aplicativo **0.1.0**, framework **Big Bang 3.0.0**, modo **Flash**. Código documentado `4400c25f85bf82fc29c1b2cccefddaa0b476cdb0`; esta manutenção preserva o binário de produção. Evidências atuais de integração estão no [PR #87](https://github.com/BrunodosSantosVaz/snake-3310/pull/87).
+Documentação oficial em português do Brasil. Aplicativo **0.1.0**, framework **Big Bang 3.0.0**, modo **Flash**. Código documentado `1d4629e20bdff5462194a86e1719b7848133608f`; esta manutenção preserva o binário de produção. Evidências atuais de integração estão no [PR #87](https://github.com/BrunodosSantosVaz/snake-3310/pull/87).
 
 ## Comece por aqui
 
@@ -21,3 +21,5 @@ Documentação oficial em português do Brasil. Aplicativo **0.1.0**, framework 
 
 
 A atualização documentada mantém o fluxo legado e os três painéis. A migração para quadro único e autonomous será validada separadamente; consulte a [operação da atualização](Operacao-framework-300). Esta revisão da Wiki é uma proposta, ainda aguardando publicação oficial.
+
+A [migração guiada](Operacao-migracao-v3) adota primeiro a configuração em inglês, conservando a esteira legada; quadro único e autonomous ainda dependem dos próximos PRs.

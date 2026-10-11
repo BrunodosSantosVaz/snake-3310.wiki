@@ -1,6 +1,6 @@
 # Rastreabilidade e cobertura documental
 
-Aplicativo **0.1.0**, framework **3.0.0**. Código `4400c25f85bf82fc29c1b2cccefddaa0b476cdb0`. Inventário de **87 fontes** e **12 funcionalidades/módulos**, todos relacionados abaixo. Hashes de fontes são prefixados SHA-256 no manifesto. A revisão independente e a CI do PR confirmam conteúdo e execução; contar páginas não é prova de entrega.
+Aplicativo **0.1.0**, framework **3.0.0**. Código `1d4629e20bdff5462194a86e1719b7848133608f`. Inventário de **87 fontes** e **12 funcionalidades/módulos**, todos relacionados abaixo. Hashes de fontes são prefixados SHA-256 no manifesto. A revisão independente e a CI do PR confirmam conteúdo e execução; contar páginas não é prova de entrega.
 
 | Funcionalidade | Requisito/regra | Página oficial | Cenário existente | Commit |
 | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ Aplicativo **0.1.0**, framework **3.0.0**. Código `4400c25f85bf82fc29c1b2cccefd
 | SNAKE-09 — Inicialização e configuração | RN-0002, RN-0003 | [Fluxo completo](Funcionalidade-09) | `src/interface/startup.test.ts:startup migrates` | `d36b9cea1ffb0b1b75c68d24dcbb864156946c72` |
 | SNAKE-10 — Seleção de testes e ferramentas | RF-QUALIDADE | [Fluxo completo](Funcionalidade-10) | `tests/scripts/affected-tests.native.mjs:unknown, deleted, empty and unsafe` | `d36b9cea1ffb0b1b75c68d24dcbb864156946c72` |
 | SNAKE-11 — Build, contratos e distribuição | RF-ENTREGA | [Fluxo completo](Funcionalidade-11) | `tests/empacotamento/smoke.test.ts:native smoke works without npm dependencies`<br>`tests/scripts/prototype-ranking.native.mjs:prototype renders a hostile nickname` | `d36b9cea1ffb0b1b75c68d24dcbb864156946c72` |
-| SNAKE-12 — Esteira, manutenção e documentação pública | RF-ENTREGA | [Fluxo completo](Funcionalidade-12) | `.bigbang/tests/test_tsuru.py:test_initialization_publishes_exact_image_and_verifies_event`<br>`.bigbang/tests/test_wiki.py:test_cli_proposal_review_and_publication_preserve_original_until_confirmed`<br>`.bigbang/tests/test_wiki.py:test_new_implemented_module_without_documentation_blocks_delivery`<br>`.bigbang/tests/test_wiki.py:test_concurrent_owner_change_is_preserved_and_publication_rejected`<br>`.bigbang/tests/test_community_public.py:test_anonymous_reader_cannot_edit_public_board`<br>`.bigbang/tests/test_flash.py:test_structural_changes_run_complete_suite`<br>`.bigbang/tests/test_faxina.py:test_apaga_o_que_terminou_e_avisa_o_resto` | `4400c25f85bf82fc29c1b2cccefddaa0b476cdb0` |
+| SNAKE-12 — Esteira, manutenção e documentação pública | RF-ENTREGA | [Fluxo completo](Funcionalidade-12) | `.bigbang/tests/test_tsuru.py:test_initialization_publishes_exact_image_and_verifies_event`<br>`.bigbang/tests/test_wiki.py:test_cli_proposal_review_and_publication_preserve_original_until_confirmed`<br>`.bigbang/tests/test_wiki.py:test_new_implemented_module_without_documentation_blocks_delivery`<br>`.bigbang/tests/test_wiki.py:test_concurrent_owner_change_is_preserved_and_publication_rejected`<br>`.bigbang/tests/test_community_public.py:test_anonymous_reader_cannot_edit_public_board`<br>`.bigbang/tests/test_flash.py:test_structural_changes_run_complete_suite`<br>`.bigbang/tests/test_faxina.py:test_apaga_o_que_terminou_e_avisa_o_resto` | `1d4629e20bdff5462194a86e1719b7848133608f` |
 
 ## Inventário e exclusões
 
@@ -28,3 +28,5 @@ As raízes incluem toda implementação do sistema, recursos, scripts, contratos
 A proposta da Wiki tem Git próprio, base fixada, branch de revisão e publicação por fast-forward. Mudança concorrente bloqueia publicação, sem força ou perda de conteúdo. Originais só são retirados após confirmar HEAD oficial. Identificação de commits do código e da Wiki consta no manifesto e no PR.
 
 A atualização para 3.0.0 altera as fontes geradas de SNAKE-12. Seus links e hashes foram revistos contra a árvore do PR #87; as demais funcionalidades preservam fontes e evidências anteriores. O histórico da matriz não é substituído por alegações de nova execução do artefato. A revisão independente desta proposta ainda está pendente.
+
+A parte config do piloto revisa AGENTS.md e bigbang.toml em SNAKE-12; os dois hashes são renovados após conferir a normalização e a remoção completa da citação, preservando fontes/evidências da aplicação. CLI externo usado no ensaio: Big Bang develop `0eadd0810229c2884ad4692a299a4968f372d9f4`.

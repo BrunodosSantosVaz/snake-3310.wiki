@@ -33,3 +33,7 @@ As branches confiadas main e develop receberam o Big Bang 2.0.0 pela primeira et
 ## Atualização atual do framework para 3.0.0
 
 A [proposta do PR #87](https://github.com/BrunodosSantosVaz/snake-3310/pull/87) contém Big Bang 3.0.0 e mantém Flash, Tsuru e o fluxo legado. O [registro operacional](Operacao-framework-300) apresenta verificações, o bloqueio documental resolvido na proposta e o snapshot com volta ensaiada. Nenhuma nova imagem, release do jogo ou mudança de produção faz parte deste PR. Migração v3, controles e piloto autonomous serão executados depois, em partes revisadas separadamente.
+
+## Piloto da v3 — configuração
+
+A [migração guiada](Operacao-migracao-v3) usa configuração em inglês e mantém três painéis e epic-branch nesta parte. A normalização não publica artefato nem muda controles do GitHub. Cada etapa exige simulação, snapshot separado, volta testada e PR revisado antes da seguinte.

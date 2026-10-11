@@ -16,3 +16,7 @@ Esta migração preserva o conhecimento dos documentos originais e o histórico 
 - [ADR-0005-wiki-publica](ADR-0005-wiki-publica)
 
 - [Atualização oficial Big Bang 3.0.0 e piloto](Operacao-framework-300): proposta no PR #87; aplicativo 0.1.0 e decisões anteriores preservados.
+
+## Piloto v3 — parte config
+
+[Configuração em inglês](Operacao-migracao-v3), com comportamento legado preservado, remoção completa da citação herdada e snapshot/rollback. O CLI externo da develop contém a correção #292; o consumidor preserva o framework instalado 3.0.0. Sem nova release ou publicação de produção nesta parte.

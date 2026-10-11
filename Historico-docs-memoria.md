@@ -214,3 +214,7 @@ em checkout isolado, preservando a suíte congelada. Não apresentar essa prova 
 ## Piloto Big Bang 3.0.0 — atualização documental
 
 A atualização oficial no PR #87 preserva o fluxo legado, mas os carimbos de versão mudam hashes de 29 fontes geradas em SNAKE-12. Revise a página funcional e os limites reais antes de renovar hashes; não trate bb verificar como substituto de bb docs validate. A #290 corrige a documentação deste piloto e a #291 registra o achado para o framework 3.0.1. Snapshot e volta local ensaiada estão na #259 e em [Operação da atualização](Operacao-framework-300). Quadro único, grouping, autonomous e publicação do piloto ainda dependem das etapas posteriores.
+
+## Piloto v3 — CLI externo para config
+
+A limpeza parcial de AGENTS.md foi corrigida no Big Bang #292, merge develop 0eadd08. O dono autorizou usar esse CLI externo com --root apontando para o projeto, sem editar .bigbang do consumidor. Snapshot novo config-fixed-292.json, porque config.json registra a tentativa anterior e nunca deve ser sobrescrito. Rollback testado em cópia: bytes originais de configuração/AGENTS restaurados. O gerador manteve a camada legada; hashes documentais de duas fontes mudaram, exigindo revisão funcional antes da renovação. Autonomy só será ligado na etapa própria, com contrato e controles conferidos.
